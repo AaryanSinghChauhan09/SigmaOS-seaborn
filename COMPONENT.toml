@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-seaborn"
+version = "0.1.0"
+category = "eda"
+description = "Seaborn statistical visualization management for SigmaOS"
