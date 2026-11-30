@@ -86,4 +86,40 @@ mod tests {
         // Act / Assert
         assert!(matches!(mgr.get_plot("x"), Err(SeabornError::PlotNotFound(_))));
     }
+
+    #[test]
+    fn test_theme_font_scale_applied_aaa() {
+        // Arrange / Act
+        let t = SeabornTheme::new("dark", "Blues").unwrap().with_font_scale(1.5);
+        // Assert
+        assert_eq!(t.font_scale, 1.5);
+        assert_eq!(t.style, "dark");
+        assert_eq!(t.palette, "Blues");
+    }
+
+    #[test]
+    fn test_unthemed_plot_not_counted_aaa() {
+        // Arrange
+        let mut mgr = SeabornManager::new();
+        mgr.add_plot(SeabornPlot::new("p1", SeabornPlotType::Boxplot, "data.csv"));
+        // Act / Assert
+        assert!(mgr.themed_plots().is_empty());
+        assert!(mgr.get_plot("p1").unwrap().theme.is_none());
+    }
+
+    #[test]
+    fn test_all_valid_palettes_accepted_aaa() {
+        // Arrange / Act / Assert
+        for pal in ["deep", "muted", "pastel", "bright", "dark", "colorblind", "Blues", "Reds", "viridis", "husl", "Set2"] {
+            assert!(SeabornTheme::new("style", pal).is_ok());
+        }
+    }
+
+    #[test]
+    fn test_plot_type_values_aaa() {
+        // Arrange / Assert
+        assert_eq!(SeabornPlotType::Heatmap, SeabornPlotType::Heatmap);
+        assert_ne!(SeabornPlotType::Regplot, SeabornPlotType::Clustermap);
+    }
+
 }
