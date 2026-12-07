@@ -43,7 +43,7 @@ impl SeabornTheme {
             "husl",
             "Set2",
         ];
-        if !valid.iter().any(|p| *p == palette) {
+        if !valid.contains(&palette) {
             return Err(SeabornError::InvalidPalette(format!(
                 "unknown palette: {}",
                 palette
