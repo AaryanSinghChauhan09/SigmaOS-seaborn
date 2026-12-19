@@ -1,6 +1,6 @@
 ---
 name: sigmaos-seaborn-maintenance
-description: Maintain SigmaOS-seaborn (system): Seaborn statistical visualization management for SigmaOS
+description: "Maintain SigmaOS-seaborn (system): Seaborn statistical visualization management for SigmaOS"
 ---
 
 # SigmaOS-seaborn Maintenance & Parity Skill
