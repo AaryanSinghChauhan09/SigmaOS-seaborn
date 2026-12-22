@@ -6,7 +6,7 @@ Seaborn statistical visualization management for SigmaOS
 
 SigmaOS-seaborn is a SigmaOS component. **Category:** eda
 
-**Provides:** (none declared)
+**Provides:** `sigmaos-seaborn`
 
 **Depends on:** (none)
 
