@@ -1,9 +1,9 @@
 # SigmaOS-seaborn
 
 - **Description:** Seaborn statistical visualization management for SigmaOS
-- **Language:** Rust · **Maturity:** implemented
+- **Language:** Rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~292 non-empty LOC
-- **Tests:** none detected
+- **Tests:** inline/unit tests detected
 - **Provides:** `sigmaos-seaborn`
 
 ## CLI
